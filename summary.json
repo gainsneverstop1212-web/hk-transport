@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:33:34.667Z",
+ "generated": "2026-11-30T14:19:36.295Z",
  "note": "遲 = 實際到站減 10 分鐘前嘅預報（分鐘，正數係比預報遲）；幽靈 = 預報 3 分鐘以上就到但突然消失",
  "watch": [
   {
@@ -9,14 +9,14 @@
    "stop": "CC811B604DD883AE",
    "name": "九巴 1A（去程）第 13 站",
    "days": 6,
-   "samples": 361,
-   "arrivals": 11,
+   "samples": 389,
+   "arrivals": 12,
    "ghosts": 0,
    "ghostRate": 0,
-   "lateAvg": -0.1,
+   "lateAvg": -0.8,
    "lateP90": -0.1,
-   "lateN": 1,
-   "schedShare": 25.1
+   "lateN": 2,
+   "schedShare": 29.4
   },
   {
    "co": "kmb",
@@ -25,14 +25,14 @@
    "stop": "904DEAF7441E3BB8",
    "name": "九巴 1A（去程）第 19 站",
    "days": 6,
-   "samples": 361,
+   "samples": 389,
    "arrivals": 11,
    "ghosts": 0,
    "ghostRate": 0,
    "lateAvg": 1.1,
    "lateP90": 1.1,
    "lateN": 2,
-   "schedShare": 14.1
+   "schedShare": 19.1
   }
  ]
 }
